@@ -219,14 +219,7 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
                   link={`https://x.com/${social.x}`}
                 />
               )}
-              {social?.mastodon && (
-                <ListItem
-                  icon={<FaMastodon />}
-                  title="Mastodon:"
-                  value={getFormattedMastodonValue(social.mastodon, false)}
-                  link={getFormattedMastodonValue(social.mastodon, true)}
-                />
-              )}
+            
               {social?.linkedin && (
                 <ListItem
                   icon={<FaLinkedin />}
@@ -375,6 +368,29 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
                   title="Email:"
                   value={social.email}
                   link={`mailto:${social.email}`}
+                />
+              )}
+                            {social?.mastodon && (
+                <ListItem
+                  icon={<FaMastodon />}
+                  title="Mastodon:"
+                  value={getFormattedMastodonValue(social.mastodon, false)}
+                  link={getFormattedMastodonValue(social.mastodon, true)}
+                  rel="me noreferrer"
+                />
+              )}
+              {social?.itchio && (
+                <ListItem
+                  icon={<SiItchdotio />}
+                  title="itch.io:"
+                  value={social.itchio
+                    .replace(/^https?:\/\//, '')
+                    .replace(/\/$/, '')}
+                  link={
+                    social.itchio.startsWith('http')
+                      ? social.itchio
+                      : `https://${social.itchio}`
+                  }
                 />
               )}
               {social?.discord && (
