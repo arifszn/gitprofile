@@ -64,7 +64,8 @@ const ListItem: React.FC<{
   value: React.ReactNode;
   link?: string;
   skeleton?: boolean;
-}> = ({ icon, title, value, link, skeleton = false }) => {
+  rel?: string;
+}> = ({ icon, title, value, link, skeleton = false, rel = 'noreferrer' }) => {
   return (
     <div className="flex justify-start py-2 px-1 items-center">
       <div className="grow font-medium gap-2 flex items-center my-1">
