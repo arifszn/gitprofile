@@ -60,6 +60,7 @@ export interface SanitizedSocial {
   stackoverflow?: string;
   website?: string;
   linktree?: string;
+  itchio?: string;
   telegram?: string;
   phone?: string;
   email?: string;
