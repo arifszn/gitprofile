@@ -192,6 +192,8 @@ interface Social {
    */
   linktree?: string;
 
+  itchio?: string;
+
   /**
    * Telegram username
    */
