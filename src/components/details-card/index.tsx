@@ -82,7 +82,7 @@ const ListItem: React.FC<{
         <a
           href={link}
           target="_blank"
-          rel="noreferrer"
+          rel={rel}
           className="flex justify-start py-2 px-1 items-center"
         >
           {value}
