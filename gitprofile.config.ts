@@ -47,25 +47,30 @@ const CONFIG = {
   },
   seo: { title: 'Daniel Andrade', description: 'Portfolio', imageURL: '' },
   social: {
-    instagram: '',
     udemy: 'daniel-andrade-martins-2',
     website: 'https://d4n1eii.github.io/',
     phone: '+351 924 490 396',
     email: 'daniel.andrade.martinsdd123bse@gmail.com',
     linkedin: 'daniel-martins-3046723b4',
-    linktree: 'https://linktr.ee/d4n1eii'
+    linktree: 'https://linktr.ee/d4n1eii',
+    mastodon: 'd4n1eii@mastodon.social',
+    itchio: 'https://d4n1eii.itch.io/'
   },
   resume: {
     fileUrl: 'resume.pdf',
   },
   skills: [
     'C++',
+    'Unity',
+    'C#',
+    '2D Game Dev',
     'Python',
     'Java',
     'JavaScript',
     'SQL',
     'Git',
     'Github',
+    
 
   ],
   experiences: [],
