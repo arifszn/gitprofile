@@ -250,7 +250,44 @@ interface Publication {
   journalName?: string;
   authors?: string;
   link?: string;
+  /**
+   * Label of the main link button, e.g. 'arXiv' or 'Paper'
+   */
+  linkLabel?: string;
+  codeUrl?: string;
+  year?: string;
+  /**
+   * Used by the publication filter: 'preprint' | 'journal' | 'conference'
+   */
+  type?: string;
   description?: string;
+}
+
+interface Hero {
+  /**
+   * Small line above the name, e.g. 'Postdoctoral researcher · Inria Rennes'
+   */
+  headline?: string;
+
+  /**
+   * One sentence under the name
+   */
+  tagline?: string;
+
+  /**
+   * Path or URL of the profile photo
+   */
+  photo?: string;
+
+  /**
+   * City shown in the footer
+   */
+  location?: string;
+
+  /**
+   * Sentence shown in the contact section; the part after ' — ' is highlighted
+   */
+  contactLine?: string;
 }
 
 interface GoogleAnalytics {
@@ -405,6 +442,11 @@ interface Config {
    * Education list
    */
   educations?: Array<Education>;
+
+  /**
+   * Top of the page: headline, tagline, photo
+   */
+  hero?: Hero;
 
   /**
    * About section

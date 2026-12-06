@@ -38,8 +38,9 @@ const CONFIG = {
   },
   seo: {
     title: 'Pierre Houedry',
-    description: '',
-    imageURL: 'https://em-content.zobj.net/source/apple/354/man-scientist_1f468-200d-1f52c.png',
+    description:
+      'Postdoctoral researcher at Inria Rennes working on graph machine learning, optimal transport and geometric learning.',
+    imageURL: 'https://pierrehouedry.github.io/avatar.jpg',
   },
   social: {
     linkedin: 'pierre-houedry',
@@ -68,22 +69,22 @@ const CONFIG = {
   ],
   experiences: [
     {
-      company: 'INRIA Rennes',
-      position: 'Postdoctoral Researcher',
-      from: '2024',
-      to: '2025',
+      company: 'Inria Rennes',
+      position: 'Postdoc',
+      from: '2025',
+      to: 'now',
       companyLink: '',
     },
     {
       company: 'IRISA Vannes',
-      position: 'Postdoctoral Researcher',
+      position: 'Postdoc',
       from: '2024',
       to: '2025',
       companyLink: '',
     },
     {
-      company: 'University of Rennes',
-      position: 'Researcher Engineer',
+      company: 'Univ. Rennes',
+      position: 'Research engineer',
       from: '2023',
       to: '2024',
       companyLink: '',
@@ -94,36 +95,48 @@ const CONFIG = {
   ],
   educations: [
     {
-      institution: 'University of Caen Normandie',
-      degree: 'PhD in Mathematics',
+      institution: 'Univ. Caen Normandie',
+      degree: 'PhD, Mathematics',
       from: '2020',
       to: '2023',
     },
     {
-      institution: 'Ecole Normale Supérieure of Rennes',
-      degree: 'MSc in Mathematics',
+      institution: 'ENS Rennes',
+      degree: 'MSc, Mathematics',
       from: '2016',
       to: '2019',
     },
   ],
+  hero: {
+    headline: 'Postdoctoral researcher · Inria Rennes',
+    tagline:
+      'I work on graph machine learning, optimal transport and geometric learning, after a PhD on p-adic cohomology.',
+    photo: '/avatar.jpg',
+    location: 'Rennes, France',
+    contactLine: 'Curious about anything — let’s chat.',
+  },
   about: {
-    title: 'About me',
+    title: 'About',
     descriptionHtml:
-      'Postdoctoral researcher at INRIA Rennes working on graph machine learning, optimal transport, and geometric learning under the supervision of <a href="https://tvayer.github.io" target="_blank" rel="noopener noreferrer">Titouan Vayer</a>. Previously I was a postdoctoral researcher in OBELIX team at IRISA Vannes under the supervision of <a href="https://ncourty.github.io" target="_blank" rel="noopener noreferrer">Nicolas Courty</a>. I obtained my PhD in Mathematics from University of Caen Normandie in 2023 under the supervision of <a href="https://www.bernardlestum.com" target="_blank" rel="noopener noreferrer">Bernard Le Stum</a> and <a href="https://poineau.users.lmno.cnrs.fr" target="_blank" rel="noopener noreferrer">Jérôme Poineau</a>, where I worked on twisted differential operators in several variables and their applications to p-adic cohomology theories.<br /><br />I am curious about anything — don’t hesitate to contact me for collaborations or just to chat!',
+      '<p>I am a postdoctoral researcher at Inria Rennes working with <a href="https://tvayer.github.io" target="_blank" rel="noopener noreferrer">Titouan Vayer</a>. Before that, I was a postdoc in the OBELIX team at IRISA Vannes with <a href="https://ncourty.github.io" target="_blank" rel="noopener noreferrer">Nicolas Courty</a>.</p><p>I received my PhD in Mathematics from the University of Caen Normandie in 2023, advised by <a href="https://www.bernardlestum.com" target="_blank" rel="noopener noreferrer">Bernard Le Stum</a> and <a href="https://poineau.users.lmno.cnrs.fr" target="_blank" rel="noopener noreferrer">Jérôme Poineau</a>, on twisted differential operators in several variables and their applications to p-adic cohomology.</p>',
   },
   publications: [
 {
   title: 'Fast Gradient-Based Approximation of Continuous Dynamic Time Warping',
+  type: 'preprint',
+  linkLabel: 'arXiv',
   journalName: 'arXiv',
   authors: 'Pierre Houedry, Romain Tavenard, Nicolas Courty, Romaric Gaudel',
   link: 'https://arxiv.org/abs/2610.13129',
   codeUrl: 'https://github.com/pierrehouedry/FastCDTW',
   year: '2026',
   description:
-    'FastCDTW, a GPU-friendly approximate solver for Continuous DTW with exact closed-form gradients for piecewise-linear warpings and an unbiased Monte Carlo estimator for smooth ones.',
+    'A GPU-friendly approximate solver for Continuous DTW, with exact closed-form gradients for piecewise-linear warpings and an unbiased Monte Carlo estimator for smooth ones.',
 },
   {
   title: 'Spherical Harmonic Optimal Transport: Application to Climate Models Comparisons',
+  type: 'preprint',
+  linkLabel: 'arXiv',
   journalName: 'arXiv',
   authors: 'Pierre Houedry, Iskander Legheraba, Léo Buecher, Nicolas Courty',
   link: 'https://arxiv.org/abs/2605.18389',
@@ -133,41 +146,49 @@ const CONFIG = {
 },
 {
   title: 'Regularized LSTM models for cleaning multivariate time series from low-cost sensors for pollen detection in the air',
+  type: 'journal',
+  linkLabel: 'Paper',
   journalName: 'Stochastic Environmental Research and Risk Assessment',
   authors: 'M’Hammed Oudrane, Pierre Houedry, Valérie Monbet, Johann Lauthier, Houssam Al Azari',
   link: 'https://link.springer.com/article/10.1007/s00477-026-03270-7',
   year: '2026',
   description:
-'A reference-regularized LSTM autoencoder framework for anomaly correction in multivariate low-cost pollen-sensor time series'
+'A reference-regularized LSTM autoencoder framework for anomaly correction in multivariate low-cost pollen-sensor time series.'
 },
 {
   title: 'Bridging Arbitrary and Tree Metrics via Differentiable Gromov Hyperbolicity',
-  journalName: 'NeurIPS',
+  type: 'conference',
+  linkLabel: 'arXiv',
+  conferenceName: 'NeurIPS 2025',
   authors: 'Pierre Houedry, Nicolas Courty, Florestan Martin-Baillon, Laetitia Chapel, Titouan Vayer',
   link: 'https://arxiv.org/abs/2505.21073',
   codeUrl: 'https://github.com/pierrehouedry/DifferentiableHyperbolicity',
   year: '2025',
   description:
-    'The paper proposes DeltaZero, a differentiable method to approximate metric spaces with tree metrics using smooth δ-hyperbolicity.',
+    'DeltaZero: a differentiable method to approximate metric spaces with tree metrics using smooth δ-hyperbolicity.',
 },
 {
   title: 'A conceptual framework for revealing minor bacterial signals in microbiome data through guided data transformation',
+  type: 'journal',
+  linkLabel: 'Paper',
   journalName: 'Methods in Ecology and Evolution',
-  authors: 'David Martin, Pierre Houedry, Fredéric Derbré and Valérie Monbet',
+  authors: 'David Martin, Pierre Houedry, Frédéric Derbré, Valérie Monbet',
   link: 'https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210x.70223',
   codeUrl: 'https://github.com/pierrehouedry/BiomeSampler',
   year: '2025',
   description:
-    'This study proposes a data transformation that downweights dominant gut bacteria to better reveal minor signals linked to host health and improve machine learning analyses.',
+    'A data transformation that downweights dominant gut bacteria to better reveal minor signals linked to host health and improve machine learning analyses.',
 },
 {
   title: 'Twisted calculus in several variables',
-  journalName: 'To appear in Tokyo Journal of Mathematics Vol.49, No.2',
+  type: 'journal',
+  linkLabel: 'arXiv',
+  journalName: 'Tokyo Journal of Mathematics, vol. 49, no. 2 (to appear)',
   authors: 'Pierre Houedry',
   link: 'https://arxiv.org/abs/2309.13277',
   year: '2024',
   description:
-    'We introduce novel concepts and establish a formal framework for twisted differential operators in the context of several variables.',
+    'New notions and a formal framework for twisted differential operators in several variables.',
 },
   ],
   googleAnalytics: {

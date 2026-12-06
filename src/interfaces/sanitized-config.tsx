@@ -100,6 +100,16 @@ export interface SanitizedPublication {
   description?: string;
   codeUrl?: string;
   year?: string;
+  linkLabel?: string;
+  type?: string;
+}
+
+export interface SanitizedHero {
+  headline: string;
+  tagline: string;
+  photo: string;
+  location: string;
+  contactLine: string;
 }
 
 export interface SanitizedAbout {
@@ -154,6 +164,7 @@ export interface SanitizedConfig {
   experiences: Array<SanitizedExperience>;
   educations: Array<SanitizedEducation>;
   certifications: Array<SanitizedCertification>;
+  hero: SanitizedHero;
   about: SanitizedAbout;
   publications: Array<SanitizedPublication>;
   googleAnalytics: SanitizedGoogleAnalytics;

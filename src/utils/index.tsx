@@ -103,6 +103,13 @@ export const getSanitizedConfig = (
         config?.educations?.filter(
           (item) => item.institution || item.degree || item.from || item.to,
         ) || [],
+      hero: {
+        headline: config?.hero?.headline || '',
+        tagline: config?.hero?.tagline || '',
+        photo: config?.hero?.photo || '',
+        location: config?.hero?.location || '',
+        contactLine: config?.hero?.contactLine || '',
+      },
       about: {
         title: config?.about?.title || 'About me',
         description: config?.about?.description || '',
