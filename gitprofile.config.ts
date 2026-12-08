@@ -30,30 +30,13 @@ const CONFIG = {
       },
     },
     external: {
-      header: 'My Projects',
+      header: 'Research Projects',
       // To hide the `External Projects` section, keep it empty.
       projects: [
         {
-          title:
-            'Access Point Selection techniques in Cell-Free Massive MIMO Networks',
+          title: 'Acoustic Metasurface Modeling and Inverse Design',
           description:
-            'In this project, we assign access points to users to maximize the total throughput and energy efficiency of the network.',
-          imageUrl: '',
-          link: '',
-        },
-        {
-          title:
-            'Access Point Location Determination in Cell-Free Massive MIMO Networks',
-          description:
-            "In this project, we've placed access points according to the distribution of users' positions to maximize the network's total throughput.",
-          imageUrl: '',
-          link: '',
-        },
-        {
-          title:
-            'Reconfigurable Intelligent Surface Assisted Multiuser MISO Systems',
-          description:
-            'In this project, we tune the angle of RIS elements to maximize the total throughput of the network using a deep reinforcement learning model.',
+            'M.Sc. research internship at GeePs, Sorbonne Université (Nov 2026 – Present). RIS-inspired wave control: an analytical metasurface model matching full-wave COMSOL simulations within ~7%, and adjoint topology optimization for beam focusing and steering reaching 39.4 dB contrast (40.3 dB in COMSOL).',
           imageUrl: '',
           link: '',
         },
@@ -61,29 +44,72 @@ const CONFIG = {
           title:
             'A User-Centric Energy-Saving Method for Dynamic 5G Heterogeneous Networks Using Deep Reinforcement Learning',
           description:
-            'In this project, we design a user-centric algorithm utilizing deep reinforcement learning to minimize the total power consumption of the network while also considering the optimality of the aggregate delay.',
+            'DQN/DDPG agents that switch 5G small cells between on/sleep/off modes, using only 22.97% of the energy of a genetic-algorithm baseline (~77% less) at 400 users with delay close to the all-on case, and ~9 ms decision time (0.45% of GA and 0.79% of PSO runtime). Published in IEEE TMC.',
+          imageUrl: '',
+          link: 'https://ieeexplore.ieee.org/document/11049041',
+        },
+        {
+          title:
+            'Self-Organizing Network Coordination using Deep Reinforcement Learning',
+          description:
+            'B.Sc. thesis (defended): a DRL framework that jointly optimizes CRE, MRO, and eICIC parameters in heterogeneous networks.',
           imageUrl: '',
           link: '',
         },
         {
           title:
-            'MRI and CT-Scan Image Classification and Clustering using Deep Learning',
+            'Reconfigurable Intelligent Surface Assisted Multiuser MISO Systems',
           description:
-            'In this project, I designed a deep convolutional neural network using depthwise separable convolution to classify malicious 2D cut MRI images and cluster them based on their similarity to a test sample.',
+            'Tuning the phase of RIS elements with a deep reinforcement learning agent to maximize the total throughput of a multiuser MISO network.',
           imageUrl: '',
           link: '',
         },
         {
-          title: 'Ecotourism Recommender System Based on Machine Learning',
+          title:
+            'Access Point Selection Techniques in Cell-Free Massive MIMO Networks',
           description:
-            "In this project, as an advisor, I collaborated on an ecotourism recommender system that provides ecotourism recommendations based on users' previous history and interests, using some matrix factorization methods.",
+            'Assigning access points to users to maximize the total throughput and energy efficiency of the network.',
+          imageUrl: '',
+          link: '',
+        },
+        {
+          title:
+            'Access Point Location Determination in Cell-Free Massive MIMO Networks',
+          description:
+            "Placing access points according to the distribution of users' positions to maximize the network's total throughput.",
+          imageUrl: '',
+          link: '',
+        },
+        {
+          title: 'Medical Image Processing using Deep Learning',
+          description:
+            'Deep learning models for MRI/CT image classification, clustering, and recommendation, reaching 99.1% test accuracy (AUC 0.997).',
+          imageUrl: '',
+          link: '',
+        },
+        {
+          title: 'Ecotourism Recommender System',
+          description:
+            'As an advisor, proposed Funk SVD matrix factorization with Bayesian Personalized Ranking to rank accommodations from user feedback.',
+          imageUrl: '',
+          link: '',
+        },
+        {
+          title: 'Face Recognition (MS-Celeb) & Detection',
+          description:
+            'A light depthwise-separable CNN (1.7M parameters) with 92.2% test accuracy on 12 identities, plus separation-index analysis for DCNN compression.',
           imageUrl: '',
           link: '',
         },
       ],
     },
   },
-  seo: { title: '', description: '', imageURL: '' },
+  seo: {
+    title: 'Erfan Rasti | Telecommunication Engineer',
+    description:
+      'Telecommunication engineer and M.Sc. student at Sorbonne Université working on 5G HetNets, Cell-Free Massive MIMO, RIS & metasurfaces, and deep reinforcement learning.',
+    imageURL: '',
+  },
   social: {
     email: 'erfanrasty@gmail.com',
     linkedin: 'erfan-rasti',
@@ -110,30 +136,73 @@ const CONFIG = {
     fileUrl: 'https://erfanrasti.github.io/uploads/resume.pdf', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
-    'Python',
-    'Linux',
-    'MATLAB',
-    'PyToch',
-    'TensorFlow',
-    'Hyprland',
-    'VS Code',
-    'Neovim',
-    'Git',
-    'GitHub',
-    'Bash Script',
-    'LATEX',
-    'Conda',
-    'Jupyter Notebook',
-    'GNOME',
-    'Markdown',
+    '5G HetNets',
+    'Cell-Free mMIMO',
+    'RIS',
+    'DSP',
+    'Metasurface Design',
+    'DRL (DQN, DDPG)',
+    'PyTorch',
+    'TensorFlow / Keras',
     'scikit-learn',
+    'Transformers',
+    'OpenCV',
+    'Python',
+    'MATLAB',
+    'C/C++',
+    'Bash',
+    'Lua',
+    'Nix',
+    'VHDL',
+    'LaTeX',
+    'COMSOL Multiphysics',
+    'Simulink',
+    'Keysight ADS',
+    'Altium Designer',
+    'Vivado',
+    'Linux (Arch, NixOS)',
+    'Git',
+    'GitHub Actions',
+    'Docker',
+    'Django',
+    'Neovim',
+    'tmux',
   ],
   experiences: [
     {
-      company: 'AUT-Wireless Research Lab.',
+      company: 'GeePs, Sorbonne Université',
+      position: 'Research Intern: Acoustic Metasurface Inverse Design',
+      from: 'Nov 2026',
+      to: 'Present',
+      companyLink: '',
+    },
+    {
+      company: 'AUT Wireless Research Lab',
       position: 'Wireless Communication Engineer',
       from: 'Dec 2022',
-      to: 'Present',
+      to: 'Jan 2026',
+      companyLink: '',
+    },
+    {
+      company: 'Amirkabir University of Technology',
+      position: 'Instructor, Digital Signal Processing Laboratory',
+      from: 'Fall 2023',
+      to: 'Spring 2025',
+      companyLink: '',
+    },
+    {
+      company: 'Amirkabir University of Technology',
+      position:
+        'Teaching Assistant, Introduction to Computational Intelligence',
+      from: 'Fall 2023',
+      to: 'Fall 2024',
+      companyLink: '',
+    },
+    {
+      company: 'Amirkabir University of Technology',
+      position: 'Teaching Assistant, Analog Communication Systems (MATLAB)',
+      from: 'Fall 2022',
+      to: 'Fall 2022',
       companyLink: '',
     },
     {
@@ -144,11 +213,57 @@ const CONFIG = {
       companyLink: '',
     },
   ],
-  certifications: [{}],
+  certificationsHeader: 'Honors & Awards',
+  certifications: [
+    {
+      name: "French Embassy Master's Scholarship",
+      body: 'French Government, through Campus France Iran',
+      year: '2026',
+      link: '',
+    },
+    {
+      name: 'SFRI Scholarship',
+      body: 'Faculty of Science & Engineering, Sorbonne Université',
+      year: '2026 – 2027',
+      link: '',
+    },
+    {
+      name: 'Ranked 15th in Electrical Engineering',
+      body: 'Among more than 120 students, Amirkabir University of Technology',
+      year: '2024',
+      link: '',
+    },
+    {
+      name: "Ranked 81st, master's entrance exam",
+      body: 'Among over 15,000 participants',
+      year: '2024',
+      link: '',
+    },
+    {
+      name: "Ranked 631st, bachelor's entrance exam",
+      body: 'Among over 270,000 participants',
+      year: '2019',
+      link: '',
+    },
+    {
+      name: '8th place, RoboCup IRAN OPEN',
+      body: 'Junior Soccer Open League (Team Robo RS), among 120 participants',
+      year: '2016',
+      link: '',
+    },
+  ],
   educations: [
     {
+      institution: 'Sorbonne Université',
+      degree:
+        'M.Sc. Telecommunication Engineering (WaveWiCom: Waves and Devices for Advanced Wireless Communication Systems)',
+      from: '2026',
+      to: '2027',
+    },
+    {
       institution: 'Amirkabir University of Technology',
-      degree: 'BS Electrical Engineering (Communication Focus)',
+      degree:
+        'B.Sc. Electrical Engineering (Communication), Minor in Computer Science · GPA 3.7/4',
       from: '2019',
       to: '2024',
     },
@@ -160,6 +275,24 @@ const CONFIG = {
       to: '2019',
     },
   ],
+  highlights: {
+    summary:
+      'Telecommunication engineer and M.Sc. student at Sorbonne Université, applying deep reinforcement learning to 5G HetNets, Cell-Free Massive MIMO, and RIS & metasurfaces.',
+    stats: [
+      { value: '~77%', label: 'DRL energy saving in 5G HetNets (IEEE TMC)' },
+      { value: '4+ yrs', label: 'Wireless & ML research' },
+      { value: '3+ yrs', label: 'Teaching DSP, CI & communications' },
+      { value: '1,400+', label: 'Open-source contributions / year' },
+    ],
+    interests: [
+      'Wireless Communications',
+      'Reinforcement Learning',
+      'Deep Learning',
+      'RIS & Metasurfaces',
+      'Computer Vision',
+      'Digital Signal Processing',
+    ],
+  },
   publications: [
     {
       title:
@@ -170,6 +303,17 @@ const CONFIG = {
       link: 'https://ieeexplore.ieee.org/document/11049041',
       description:
         'Energy consumption (EC) represents a significant challenge for 5G and 6G mobile networks, necessitating a primary focus on optimizing energy savings (ES). This paper illustrates the practical benefits of a user-centric deep reinforcement learning (DRL) models in achieving a green cellular network. The primary objective is to optimize energy usage in a heterogeneous network (HetNet). The optimization of power consumption (PC) in such networks is a non-convex and NP-hard problem. To address this challenge, we propose using reinforcement learning (RL). Due to the extensive state and action space, classical RL approaches are unsuitable. Therefore, the adoption of DRL methods, notably the deep Q-network (DQN) and deep deterministic policy gradient (DDPG) methods, is necessary. The proposed approach entails a user-centric connection establishment, whereby small base stations (SBSs) are switched to an on mode. The mode switching determined by the DRL methods is controlled by an anti-abrupt transition mechanism, which prevents unnecessary oscillations in the network. The results are benchmarked against existing approaches, specifically genetic algorithm (GA) and particle swarm optimization (PSO) for ES. The proposed methods outperform both GA and PSO optimization techniques in terms of ES and significantly reduce time consumption, enhancing its practical implementation feasibility.',
+    },
+    {
+      title:
+        'Energy-Saving for User-Centric Dynamic 5G HetNets Using DRL Method',
+      conferenceName:
+        'IEEE 16th International Conference on Information and Knowledge Technology (IKT) 2025',
+      journalName: '',
+      authors: 'Erfan Rasti, Mohammad Ali Arami, Abbas Mohammadi',
+      link: '',
+      description:
+        'Conference version of the user-centric deep reinforcement learning energy-saving method for dynamic 5G heterogeneous networks, using DQN and DDPG agents to switch small base stations between on, sleep, and off modes.',
     },
   ],
   // Display articles from your medium or dev account. (Optional)

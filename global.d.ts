@@ -246,6 +246,23 @@ interface Publication {
   description?: string;
 }
 
+interface Highlights {
+  /**
+   * Short headline / summary shown at the top of the page
+   */
+  summary?: string;
+
+  /**
+   * Key numbers, e.g. { value: '~77%', label: 'DRL energy saving' }
+   */
+  stats?: Array<{ value: string; label: string }>;
+
+  /**
+   * Research interest tags
+   */
+  interests?: Array<string>;
+}
+
 interface GoogleAnalytics {
   /**
    * GA3 tracking id/GA4 tag id UA-XXXXXXXXX-X | G-XXXXXXXXXX
@@ -351,6 +368,16 @@ interface Config {
    * Certifications list
    */
   certifications?: Array<Certification>;
+
+  /**
+   * Title of the certifications card (e.g. 'Honors & Awards')
+   */
+  certificationsHeader?: string;
+
+  /**
+   * Highlights card (summary, key stats, research interests)
+   */
+  highlights?: Highlights;
 
   /**
    * Education list

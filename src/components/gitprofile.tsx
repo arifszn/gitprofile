@@ -28,6 +28,7 @@ import ExternalProjectCard from './external-project-card';
 import BlogCard from './blog-card';
 import Footer from './footer';
 import PublicationCard from './publication-card';
+import HighlightsCard from './highlights-card';
 
 /**
  * Renders the GitProfile component.
@@ -225,6 +226,7 @@ const GitProfile = ({ config }: { config: Config }) => {
                   )}
                   {sanitizedConfig.certifications.length !== 0 && (
                     <CertificationCard
+                      header={sanitizedConfig.certificationsHeader}
                       loading={loading}
                       certifications={sanitizedConfig.certifications}
                     />
@@ -239,6 +241,14 @@ const GitProfile = ({ config }: { config: Config }) => {
               </div>
               <div className="lg:col-span-2 col-span-1">
                 <div className="grid grid-cols-1 gap-6">
+                  {(sanitizedConfig.highlights.summary ||
+                    sanitizedConfig.highlights.stats.length !== 0 ||
+                    sanitizedConfig.highlights.interests.length !== 0) && (
+                    <HighlightsCard
+                      loading={loading}
+                      highlights={sanitizedConfig.highlights}
+                    />
+                  )}
                   {sanitizedConfig.projects.github.display && (
                     <GithubProjectCard
                       header={sanitizedConfig.projects.github.header}

@@ -37,7 +37,7 @@
   /* border radius */
   --radius-selector: 3rem;
   --radius-field: 3rem;
-  --radius-box: 3rem;
+  --radius-box: 1.5rem;
 
   /* base sizes */
   --size-selector: 0.25rem;
@@ -78,8 +78,18 @@
 body {
   margin: 0;
   font-family:
-    -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu',
-    'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    'Inter',
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Roboto',
+    'Oxygen',
+    'Ubuntu',
+    'Cantarell',
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -104,6 +114,98 @@ svg {
   -ms-transform: scale(1.01) !important;
   -webkit-transform: scale(1.01) !important;
   transform: scale(1.01) !important;
+}
+
+/* ---------- Modern refresh (keeps the GitProfile layout) ---------- */
+
+.page-bg {
+  background-image:
+    radial-gradient(
+      60rem 40rem at 0% 0%,
+      color-mix(in oklab, var(--color-primary) 14%, transparent),
+      transparent 70%
+    ),
+    radial-gradient(
+      50rem 35rem at 100% 10%,
+      color-mix(in oklab, var(--color-secondary) 14%, transparent),
+      transparent 70%
+    );
+  background-attachment: fixed;
+}
+
+.card {
+  border: 1px solid
+    color-mix(in oklab, var(--color-base-content) 8%, transparent);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.page-bg .card:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in oklab, var(--color-primary) 30%, transparent);
+  box-shadow: 0 12px 32px -12px
+    color-mix(in oklab, var(--color-base-content) 25%, transparent);
+}
+
+.card-title {
+  position: relative;
+  padding-left: 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.card-title::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 15%;
+  height: 70%;
+  width: 4px;
+  border-radius: 9999px;
+  background: linear-gradient(
+    180deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+}
+
+.text-gradient {
+  background: linear-gradient(
+    90deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-card {
+  position: relative;
+}
+
+.hero-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--color-primary),
+    var(--color-secondary),
+    var(--color-accent)
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .z-hover {
+    transition: none !important;
+  }
+  .page-bg .card:hover {
+    transform: none;
+  }
 }
 
 .pb-0-important {

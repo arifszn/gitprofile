@@ -100,6 +100,12 @@ export const getSanitizedConfig = (
           (certification) =>
             certification.year || certification.name || certification.body,
         ) || [],
+      certificationsHeader: config?.certificationsHeader || 'Certification',
+      highlights: {
+        summary: config?.highlights?.summary || '',
+        stats: config?.highlights?.stats || [],
+        interests: config?.highlights?.interests || [],
+      },
       educations:
         config?.educations?.filter(
           (item) => item.institution || item.degree || item.from || item.to,

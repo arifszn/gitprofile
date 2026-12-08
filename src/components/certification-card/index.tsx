@@ -20,9 +20,13 @@ const ListItem = ({
     ></div>
     <div className="my-0.5 text-xs">{year}</div>
     <div className="font-medium">
-      <a href={link} target="_blank" rel="noreferrer">
-        {name}
-      </a>
+      {link ? (
+        <a href={link} target="_blank" rel="noreferrer">
+          {name}
+        </a>
+      ) : (
+        name
+      )}
     </div>
     <h3 className="mb-4 font-normal">{body}</h3>
   </li>
@@ -31,9 +35,11 @@ const ListItem = ({
 const CertificationCard = ({
   certifications,
   loading,
+  header = 'Certification',
 }: {
   certifications: SanitizedCertification[];
   loading: boolean;
+  header?: string;
 }) => {
   const renderSkeleton = () => {
     const array = [];
@@ -66,9 +72,7 @@ const CertificationCard = ({
             {loading ? (
               skeleton({ widthCls: 'w-32', heightCls: 'h-8' })
             ) : (
-              <span className="text-base-content opacity-70">
-                Certification
-              </span>
+              <span className="text-base-content opacity-70">{header}</span>
             )}
           </h5>
         </div>
