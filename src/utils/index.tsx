@@ -81,6 +81,8 @@ export const getSanitizedConfig = (
         email: config?.social?.email,
         telegram: config?.social?.telegram,
         researchGate: config?.social?.researchGate,
+        googleScholar: config?.social?.googleScholar,
+        orcid: config?.social?.orcid,
         discord: config?.social?.discord,
       },
       resume: {

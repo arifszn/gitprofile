@@ -47,6 +47,8 @@ export interface SanitizedSocial {
   x?: string;
   mastodon?: string;
   researchGate?: string;
+  googleScholar?: string;
+  orcid?: string;
   facebook?: string;
   instagram?: string;
   reddit?: string;

@@ -128,6 +128,16 @@ interface Social {
   researchGate?: string;
 
   /**
+   * Google Scholar user id (the `user=` value in the profile URL)
+   */
+  googleScholar?: string;
+
+  /**
+   * ORCID iD, e.g. 0000-0000-0000-0000
+   */
+  orcid?: string;
+
+  /**
    * Facebook
    */
   facebook?: string;
