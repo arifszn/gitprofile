@@ -46,7 +46,7 @@ const AvatarCard: React.FC<AvatarCardProps> = ({
       link.click();
       link.remove();
       window.URL.revokeObjectURL(objectUrl);
-    } catch (error) {
+    } catch {
       window.location.href = resumeFileUrl as string;
     }
   };
