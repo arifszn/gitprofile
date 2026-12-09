@@ -219,7 +219,7 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
                   link={`https://x.com/${social.x}`}
                 />
               )}
-            
+
               {social?.linkedin && (
                 <ListItem
                   icon={<FaLinkedin />}
@@ -341,7 +341,10 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
                     .replace(/^www\./, '')}
                   link={
                     !social.linktree.startsWith('http')
-                      ? `https://linktr.ee/${social.linktree.replace(/^https?:\/\//, '').replace(/^linktr\.ee\//, '').replace(/^www\./, '')}`
+                      ? `https://linktr.ee/${social.linktree
+                          .replace(/^https?:\/\//, '')
+                          .replace(/^linktr\.ee\//, '')
+                          .replace(/^www\./, '')}`
                       : social.linktree
                   }
                 />
@@ -370,7 +373,7 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
                   link={`mailto:${social.email}`}
                 />
               )}
-                            {social?.mastodon && (
+              {social?.mastodon && (
                 <ListItem
                   icon={<FaMastodon />}
                   title="Mastodon:"

@@ -38,9 +38,8 @@ const CONFIG = {
           title: 'Slime Slayer',
           description:
             'Small and simple game built with TypeScript and Three.js',
-         imageUrl: '/images/slimeslayer.png',
-          link:
-            'https://github.com/D4n1eii/Computer-Graphics-With-Three-Js',
+          imageUrl: '/images/slimeslayer.png',
+          link: 'https://github.com/D4n1eii/Computer-Graphics-With-Three-Js',
         },
       ],
     },
@@ -71,8 +70,6 @@ const CONFIG = {
     'SQL',
     'Git',
     'Github',
-    
-
   ],
   experiences: [],
   certifications: [],
@@ -111,11 +108,7 @@ const CONFIG = {
     displayAvatarRing: true,
 
     // Available themes. To remove any theme, exclude from here.
-    themes: [
-      'dark',
-      'night',
-      'light',
-    ],
+    themes: ['dark', 'night', 'light'],
   },
 
   // Optional Footer. Supports plain text or HTML.

@@ -230,6 +230,7 @@ const CONFIG = {
     stackoverflow: '', // example: '1/jeff-atwood'
     discord: '',
     telegram: '',
+    airwiggles: '', // example: 'https://www.airwiggles.com/u/0a884372'
     website: 'https://www.arifszn.com',
     phone: '',
     email: '',
@@ -494,7 +495,7 @@ Your avatar and bio will be fetched from GitHub automatically.
 
 ### Social Links
 
-You can link your social media services you're using, including LinkedIn, X, Mastodon, ResearchGate, Facebook, Instagram, Reddit, Threads, YouTube, Udemy, Dribbble, Behance, Medium, dev, Stack Overflow, Discord, Telegram, personal website, phone and email.
+You can link your social media services you're using, including LinkedIn, X, Mastodon, ResearchGate, Facebook, Instagram, Reddit, Threads, YouTube, Udemy, Dribbble, Behance, Medium, dev, Stack Overflow, Discord, Telegram, Airwiggles, personal website, phone and email. The Airwiggles icon is loaded from `public/images/airwiggles.png`.
 
 ```ts
 // gitprofile.config.ts
@@ -518,6 +519,7 @@ const CONFIG = {
     stackoverflow: '',
     discord: '',
     telegram: '',
+    airwiggles: '',
     website: '',
     phone: '',
     email: '',
