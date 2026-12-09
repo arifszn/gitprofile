@@ -77,6 +77,9 @@ export const getSanitizedConfig = (
         dev: config?.social?.dev,
         stackoverflow: config?.social?.stackoverflow,
         website: config?.social?.website,
+        linktree: config?.social?.linktree,
+        itchio: config?.social?.itchio,
+        airwiggles: config?.social?.airwiggles,
         phone: config?.social?.phone,
         email: config?.social?.email,
         telegram: config?.social?.telegram,
@@ -84,7 +87,10 @@ export const getSanitizedConfig = (
         discord: config?.social?.discord,
       },
       resume: {
-        fileUrl: config?.resume?.fileUrl || '',
+        fileUrl: config?.resume?.fileUrl
+          ? new URL(config.resume.fileUrl, window.location.origin + CONFIG.base)
+              .href
+          : '',
       },
       skills: config?.skills || [],
       experiences:
