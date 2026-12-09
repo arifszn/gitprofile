@@ -195,6 +195,11 @@ interface Social {
   itchio?: string;
 
   /**
+   * Airwiggles profile URL
+   */
+  airwiggles?: string;
+
+  /**
    * Telegram username
    */
   telegram?: string;

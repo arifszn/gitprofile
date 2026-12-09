@@ -79,6 +79,7 @@ export const getSanitizedConfig = (
         website: config?.social?.website,
         linktree: config?.social?.linktree,
         itchio: config?.social?.itchio,
+        airwiggles: config?.social?.airwiggles,
         phone: config?.social?.phone,
         email: config?.social?.email,
         telegram: config?.social?.telegram,

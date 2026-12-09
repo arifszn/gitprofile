@@ -393,6 +393,27 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
                   }
                 />
               )}
+              {social?.airwiggles && (
+                <ListItem
+                  icon={
+                    <img
+                      src="/images/airwiggles.png"
+                      alt="Airwiggles"
+                      className="w-4 h-4 object-contain"
+                    />
+                  }
+                  title="Airwiggles:"
+                  value={social.airwiggles
+                    .replace(/^https?:\/\//, '')
+                    .replace(/^www\./, '')
+                    .replace(/\/$/, '')}
+                  link={
+                    social.airwiggles.startsWith('http')
+                      ? social.airwiggles
+                      : `https://${social.airwiggles}`
+                  }
+                />
+              )}
               {social?.discord && (
                 <ListItem
                   icon={<RiDiscordFill />}

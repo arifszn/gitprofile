@@ -54,7 +54,8 @@ const CONFIG = {
     linkedin: 'daniel-martins-3046723b4',
     linktree: 'https://linktr.ee/d4n1eii',
     mastodon: 'd4n1eii@mastodon.social',
-    itchio: 'https://d4n1eii.itch.io/'
+    itchio: 'https://d4n1eii.itch.io/',
+    airwiggles: 'https://www.airwiggles.com/u/0a884372',
   },
   resume: {
     fileUrl: 'resume.pdf',

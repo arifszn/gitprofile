@@ -61,6 +61,7 @@ export interface SanitizedSocial {
   website?: string;
   linktree?: string;
   itchio?: string;
+  airwiggles?: string;
   telegram?: string;
   phone?: string;
   email?: string;
