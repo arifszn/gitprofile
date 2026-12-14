@@ -188,6 +188,18 @@ interface Social {
   website?: string;
 
   /**
+   * Linktree URL
+   */
+  linktree?: string;
+
+  itchio?: string;
+
+  /**
+   * Airwiggles profile URL
+   */
+  airwiggles?: string;
+
+  /**
    * Telegram username
    */
   telegram?: string;

@@ -11,6 +11,7 @@ import {
   FaDev,
   FaFacebook,
   FaGlobe,
+  FaLink,
   FaLinkedin,
   FaMastodon,
   FaReddit,
@@ -21,7 +22,7 @@ import {
 import { FaSquareThreads } from 'react-icons/fa6';
 import { MdLocationOn } from 'react-icons/md';
 import { RiDiscordFill, RiMailFill, RiPhoneFill } from 'react-icons/ri';
-import { SiResearchgate, SiX, SiUdemy } from 'react-icons/si';
+import { SiItchdotio, SiResearchgate, SiX, SiUdemy } from 'react-icons/si';
 import { Profile } from '../../interfaces/profile';
 import {
   SanitizedGithub,
@@ -63,7 +64,8 @@ const ListItem: React.FC<{
   value: React.ReactNode;
   link?: string;
   skeleton?: boolean;
-}> = ({ icon, title, value, link, skeleton = false }) => {
+  rel?: string;
+}> = ({ icon, title, value, link, skeleton = false, rel = 'noreferrer' }) => {
   return (
     <div className="flex justify-start py-2 px-1 items-center">
       <div className="grow font-medium gap-2 flex items-center my-1">
@@ -80,7 +82,7 @@ const ListItem: React.FC<{
         <a
           href={link}
           target="_blank"
-          rel="noreferrer"
+          rel={rel}
           className="flex justify-start py-2 px-1 items-center"
         >
           {value}
@@ -217,14 +219,7 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
                   link={`https://x.com/${social.x}`}
                 />
               )}
-              {social?.mastodon && (
-                <ListItem
-                  icon={<FaMastodon />}
-                  title="Mastodon:"
-                  value={getFormattedMastodonValue(social.mastodon, false)}
-                  link={getFormattedMastodonValue(social.mastodon, true)}
-                />
-              )}
+
               {social?.linkedin && (
                 <ListItem
                   icon={<FaLinkedin />}
@@ -335,6 +330,25 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
                   }
                 />
               )}
+              {social?.linktree && (
+                <ListItem
+                  icon={<FaLink />}
+                  title="Linktree:"
+                  value={social.linktree
+                    .replace('https://', '')
+                    .replace('http://', '')
+                    .replace(/^linktr\.ee\//, '')
+                    .replace(/^www\./, '')}
+                  link={
+                    !social.linktree.startsWith('http')
+                      ? `https://linktr.ee/${social.linktree
+                          .replace(/^https?:\/\//, '')
+                          .replace(/^linktr\.ee\//, '')
+                          .replace(/^www\./, '')}`
+                      : social.linktree
+                  }
+                />
+              )}
               {social?.telegram && (
                 <ListItem
                   icon={<FaTelegram />}
@@ -357,6 +371,50 @@ const DetailsCard = ({ profile, loading, social, github }: Props) => {
                   title="Email:"
                   value={social.email}
                   link={`mailto:${social.email}`}
+                />
+              )}
+              {social?.mastodon && (
+                <ListItem
+                  icon={<FaMastodon />}
+                  title="Mastodon:"
+                  value={getFormattedMastodonValue(social.mastodon, false)}
+                  link={getFormattedMastodonValue(social.mastodon, true)}
+                  rel="me noreferrer"
+                />
+              )}
+              {social?.itchio && (
+                <ListItem
+                  icon={<SiItchdotio />}
+                  title="itch.io:"
+                  value={social.itchio
+                    .replace(/^https?:\/\//, '')
+                    .replace(/\/$/, '')}
+                  link={
+                    social.itchio.startsWith('http')
+                      ? social.itchio
+                      : `https://${social.itchio}`
+                  }
+                />
+              )}
+              {social?.airwiggles && (
+                <ListItem
+                  icon={
+                    <img
+                      src="/images/airwiggles.png"
+                      alt="Airwiggles"
+                      className="w-4 h-4 object-contain"
+                    />
+                  }
+                  title="Airwiggles:"
+                  value={social.airwiggles
+                    .replace(/^https?:\/\//, '')
+                    .replace(/^www\./, '')
+                    .replace(/\/$/, '')}
+                  link={
+                    social.airwiggles.startsWith('http')
+                      ? social.airwiggles
+                      : `https://${social.airwiggles}`
+                  }
                 />
               )}
               {social?.discord && (
