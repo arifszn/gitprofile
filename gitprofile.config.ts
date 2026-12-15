@@ -53,8 +53,8 @@ const CONFIG = {
   },
   seo: { title: 'Portfolio of Ariful Alam', description: '', imageURL: '' },
   social: {
-    linkedin: 'ariful-alam',
-    x: 'arif_szn',
+    linkedin: 'arifulalamszn',
+    x: 'arifulalamszn',
     mastodon: 'arifszn@mastodon.social',
     researchGate: '',
     facebook: '',
