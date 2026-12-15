@@ -213,8 +213,8 @@ const CONFIG = {
   },
   seo: { title: 'Portfolio of Ariful Alam', description: '', imageURL: '' },
   social: {
-    linkedin: 'ariful-alam',
-    x: 'arif_szn',
+    linkedin: 'arifulalamszn',
+    x: 'arifulalamszn',
     mastodon: 'arifszn@mastodon.social',
     researchGate: '',
     facebook: '',
@@ -501,8 +501,8 @@ You can link your social media services you're using, including LinkedIn, X, Mas
 const CONFIG = {
   // ...
   social: {
-    linkedin: 'ariful-alam',
-    x: 'arif_szn',
+    linkedin: 'arifulalamszn',
+    x: 'arifulalamszn',
     mastodon: 'arifszn@mastodon.social',
     researchGate: '',
     facebook: '',
